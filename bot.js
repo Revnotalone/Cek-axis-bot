@@ -8,7 +8,7 @@ const TelegramBot = require('node-telegram-bot-api');
 const xlku = require('./xl-ku.js');
 
 // ============ KONFIG ============
-const BOT_TOKEN = '8273797655:AAGFjB7px-1XprLNR_6QNUWuqIFW_qm2owM';
+const BOT_TOKEN = '8273797655:AAGFjB7px-1XprLNR_6QNUWuqIjyjqm2owM';
 
 const creator = 'Rev';
 const channelUrl = 'https://t.me/chbotrev';
